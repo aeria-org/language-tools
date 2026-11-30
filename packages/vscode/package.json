@@ -62,7 +62,7 @@
     "@aeria-lang/language-server": "file:../language-server",
     "@types/node": "^26.6.6",
     "@types/vscode": "1.146.0",
-    "@vscode/vsce": "^4.1.0",
+    "@vscode/vsce": "^4.1.1",
     "ovsx": "^1.2.0"
   },
   "dependencies": {
